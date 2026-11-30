@@ -1,0 +1,20 @@
+{
+    "policy_name": "Project25 Lab Egress Policy",
+    "version": "1.0",
+    "default_action": "DENY",
+    "allowed_clients": [
+        "10.10.250.20"
+    ],
+    "allowed_destination_ports": [
+        80,
+        443
+    ],
+    "allowed_methods": [
+        "GET",
+        "HEAD"
+    ],
+    "require_user_agent": true,
+    "external_access": false,
+    "log_allowed_requests": true,
+    "log_denied_requests": true
+}

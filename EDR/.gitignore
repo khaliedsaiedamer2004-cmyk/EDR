@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+logs/
+datasets/
+evidence/
+*.db
+*.pcap
+*.pcapng
+.env
+
+# Phase 05 - Local experimental artifacts
+/imports/
+/reports/phase05/
+/config/windows/audit-policy-*.csv
+/config/windows/sysmon-baseline.txt
+/config/windows/sysmon-configured.txt
+/config/windows/sysmon-schema.txt
