@@ -1,0 +1,78 @@
+{
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "P25-R001",
+      "name": "Process Creation Observed",
+      "enabled": true,
+      "category": "monitoring",
+      "severity": "informational",
+      "description": "A process creation event was recorded.",
+      "conditions": [
+        {"field": "source", "operator": "equals", "value": "Sysmon"},
+        {"field": "event_id", "operator": "equals", "value": 1}
+      ]
+    },
+    {
+      "id": "P25-R002",
+      "name": "Network Connection Observed",
+      "enabled": true,
+      "category": "monitoring",
+      "severity": "informational",
+      "description": "A network connection was recorded.",
+      "conditions": [
+        {"field": "source", "operator": "equals", "value": "Sysmon"},
+        {"field": "event_id", "operator": "equals", "value": 3}
+      ]
+    },
+    {
+      "id": "P25-R003",
+      "name": "Missing Process Attribution",
+      "enabled": true,
+      "category": "data_quality",
+      "severity": "low",
+      "description": "Network event lacks process image information.",
+      "conditions": [
+        {"field": "source", "operator": "equals", "value": "Sysmon"},
+        {"field": "event_id", "operator": "equals", "value": 3},
+        {"field": "image", "operator": "is_null"}
+      ]
+    },
+    {
+      "id": "P25-R004",
+      "name": "Audit Policy Changed",
+      "enabled": true,
+      "category": "security_review",
+      "severity": "medium",
+      "description": "An audit policy change requires contextual review.",
+      "conditions": [
+        {"field": "source", "operator": "equals", "value": "Windows Security"},
+        {"field": "event_id", "operator": "equals", "value": 4719}
+      ]
+    },
+    {
+      "id": "P25-R005",
+      "name": "Sysmon Configuration Changed",
+      "enabled": true,
+      "category": "security_review",
+      "severity": "medium",
+      "description": "A Sysmon configuration change requires contextual review.",
+      "conditions": [
+        {"field": "source", "operator": "equals", "value": "Sysmon"},
+        {"field": "event_id", "operator": "equals", "value": 16}
+      ]
+    },
+    {
+      "id": "P25-R006",
+      "name": "Registry Value Modified",
+      "enabled": true,
+      "category": "monitoring",
+      "severity": "informational",
+      "description": "A registry value modification was recorded.",
+      "conditions": [
+        {"field": "source", "operator": "equals", "value": "Sysmon"},
+        {"field": "event_id", "operator": "equals", "value": 13}
+      ]
+    }
+  ]
+}

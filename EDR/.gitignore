@@ -12,6 +12,10 @@ evidence/
 # Phase 05 - Local experimental artifacts
 /imports/
 /reports/phase05/
+
+# Phase 06 - generated findings/alerts derived from private telemetry
+/reports/phase06/
+/logs/edr/
 /config/windows/audit-policy-*.csv
 /config/windows/sysmon-baseline.txt
 /config/windows/sysmon-configured.txt

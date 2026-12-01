@@ -1,0 +1,7 @@
+EDR collaborator documentation package
+
+This package contains newly written documentation, not the actual Kali source tree or raw telemetry.
+Extract it, then run: bash /path/to/EDR-Collaborator-Handoff/apply-docs.sh ~/Project25
+The installer refuses to overwrite different existing files.
+Read payload/README.md and payload/docs/handoff/08-PUBLISHING.md.
+No GitHub upload has been performed by this package.

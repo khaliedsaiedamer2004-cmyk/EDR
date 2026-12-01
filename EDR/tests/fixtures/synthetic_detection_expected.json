@@ -1,0 +1,29 @@
+{
+  "_label": "SYNTHETIC ground truth for controlled detection testing (Phase 06.10). Not real telemetry.",
+  "total_events": 7,
+  "valid_events": 7,
+  "invalid_events": 0,
+  "duplicate_events": 0,
+  "total_matches": 7,
+  "unique_matched_events": 6,
+  "unmatched_events": 1,
+  "per_rule": {
+    "P25-R001": 1,
+    "P25-R002": 2,
+    "P25-R003": 1,
+    "P25-R004": 1,
+    "P25-R005": 1,
+    "P25-R006": 1
+  },
+  "per_category": {
+    "monitoring": 4,
+    "data_quality": 1,
+    "security_review": 2
+  },
+  "event_severity": {
+    "note": "record_id 3 matches R002(informational)+R003(low) => effective low; R004 and R005 are medium",
+    "informational": 3,
+    "low": 1,
+    "medium": 2
+  }
+}
